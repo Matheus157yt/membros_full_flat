@@ -1,0 +1,4 @@
+{
+  "name": "backend",
+  "dependencies": { "express": "^4", "mongoose": "^7" }
+}
